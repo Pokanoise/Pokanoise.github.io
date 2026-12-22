@@ -389,7 +389,9 @@
   @media (max-width:560px){.tools-rows > div{grid-template-columns:minmax(0,1fr);gap:10px}.tools-rows dd{font-size:1.12rem}}
 
   /* ---------- tools and interests, moved up under the hero ---------- */
-  .top-strip{margin-top:0}
+  /* a little air between the hero plate above and the Languages row,
+     while the list still reads as one connected run */
+  .top-strip{margin-top:24px}
   /* no dark separator: Open to's thin bottom rule is the only line
      between the facts and Languages, and the badge rows take the
      same 12px row padding as the Based in and Open to rows */
@@ -446,9 +448,9 @@
   .contact-links .text-link:hover{text-decoration:underline;text-underline-offset:5px}
 
   @media (max-width:900px){
-    /* stacked, the plate sits between the facts and the badge rows,
-       so keep breathing room under it */
-    .hero{grid-template-columns:1fr;padding-bottom:clamp(24px,4vw,48px)}
+    /* stacked, the plate sits between the facts and the badge rows;
+       the top strip's own margin supplies most of the breathing room */
+    .hero{grid-template-columns:1fr;padding-bottom:clamp(12px,2vw,24px)}
     h1{font-size:clamp(2.4rem,12.5vw,5.9rem)}
     figure.plate{max-width:440px}
     .project{grid-template-columns:64px minmax(0,1fr);row-gap:24px}
