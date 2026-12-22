@@ -396,7 +396,8 @@
   .top-strip .tools-rows{margin-top:0;border-top:none}
   .top-strip .tools-rows > div{padding:12px 0}
   .top-interests h2{font-family:"Archivo",system-ui,sans-serif;font-size:.68rem;font-weight:600;text-transform:uppercase;letter-spacing:.16em;color:var(--ink-soft);margin:0 0 12px}
-  .top-lists{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:clamp(36px,6vw,88px);align-items:start}
+  /* extra breathing room between the Tools and frameworks row and the lists */
+  .top-lists{margin-top:18px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:clamp(36px,6vw,88px);align-items:start}
   #work{padding-top:clamp(48px,5vw,72px)}
   @media (max-width:700px){
     .top-lists{grid-template-columns:minmax(0,1fr)}
@@ -526,21 +527,17 @@
       <h1>Isaiah <em>Thomas</em></h1>
       <p class="role">Software Engineer</p>
       <p class="intro">
-        I just graduated from Arizona State University with a B.S. in Computer
-        Science, with certificates in Computer Gaming and in Artificial
-        Intelligence and Digital Media. I built a reusable game engine library
-        in C#, and I build shaders, tools, and web services.
+        I am an Arizona State University Computer Science graduate. I built a
+        reusable game engine library in C#, and I build shaders, tools, and
+        web services.
       </p>
       <p class="intro">
         I am interested in <strong>AI that lives inside games</strong> and assists
-        the people who make them, not AI that replaces them. That pulls me
-        toward emergent behavior, simulation, and systems that adapt and
-        surprise you, and toward tools and interfaces that help other
-        developers build faster and make things anyone can use.
+        the people who make them, not AI that replaces them.
       </p>
       <dl class="facts">
         <div><dt>Based in</dt><dd>Arizona</dd></div>
-        <div><dt>Open to</dt><dd>Entry-level roles across IT, informatics, analytics, gaming, AI, and systems, including public sector work</dd></div>
+        <div><dt>Open to</dt><dd>Entry-level roles across IT, informatics, analytics, and public sector work</dd></div>
       </dl>
     </div>
 
@@ -596,11 +593,11 @@
       <div class="about-block top-interests">
         <h2 id="into-h">What I am into</h2>
         <ul class="about-list">
-          <li><strong>Game engine systems, shaders, procedural generation</strong></li>
-          <li><strong>Graphics programming and simulation</strong></li>
+          <li><strong>Game engine systems and developer tools</strong></li>
+          <li><strong>Graphics programming, shaders, and simulation</strong></li>
+          <li><strong>Procedural generation</strong></li>
           <li><strong>Emergent AI in games</strong></li>
           <li><strong>AI agents as a tool for engineers</strong></li>
-          <li><strong>Developer tools</strong></li>
           <li><strong>Accessible UX and UI</strong></li>
           <li><strong>Theoretical computer science</strong></li>
         </ul>
@@ -661,13 +658,11 @@
           the texture itself, so the models need no texture files. For every pixel it
           measures the distance to the nearest feature point across 27 neighboring cells,
           layers fractal octaves on top, and displaces normals so flat geometry reads
-          as organic surface. I applied it to three different models: a textureless
-          coral model, a sphere, and a plane, with live controls for tuning the effect.
-          I chose the plane and sphere specifically to observe how cellular noise differs
-          from Perlin noise for terrain deformation. As a bonus exercise, I also grew
-          coral with an L-system to show that this can be extended to procedurally
-          generated assets. I also wrote a step-by-step
-          implementation guide that walks through how the shader is built.
+          as organic surface. I applied it to a coral model, a sphere, and a plane,
+          with live controls for tuning the effect. I chose the plane and sphere
+          specifically to observe how cellular noise differs from Perlin noise for
+          terrain deformation. As a bonus exercise, I also grew coral with an L-system
+          to show that this can be extended to procedurally generated assets.
         </p>
         <ul class="tech"><li>C#</li><li>HLSL</li><li>MonoGame</li></ul>
         <div class="plinks">
@@ -692,8 +687,7 @@
         <h3>ReportAssist</h3>
         <p class="desc">
           Built with Riley Anderson and Tanis Peterson, ReportAssist is a
-          high-assurance workflow for GDMS GPT in engineering documentation,
-          with human review before anything is approved.
+          high-assurance workflow for GDMS GPT in engineering documentation.
         </p>
         <p class="desc">
           Engineering documents support high-risk decisions, so generated text
@@ -723,8 +717,7 @@
         </div>
         <p class="desc" style="margin-top:11px">
           Built for technical writers, systems engineers, compliance officers,
-          and program managers, the AI-agnostic workflow makes writers faster
-          without replacing them, with auditable output and cross-model
+          and program managers, the workflow is AI-agnostic, with cross-model
           validation. Under NDA, the public repository holds the poster and
           a high-level summary only.
         </p>
@@ -747,9 +740,8 @@
         <p class="lane">Systems and Tools · Graphics and Gaming</p>
         <h3>MonoGame Component Engine</h3>
         <p class="desc">
-          A reusable game engine library with an entity-component system at its
-          core, custom material and terrain rendering, rigidbody physics with
-          colliders, a GUI toolkit, and A* pathfinding.
+          An entity-component engine with custom material and terrain rendering,
+          rigidbody physics with colliders, a GUI toolkit, and A* pathfinding.
         </p>
         <ul class="tech"><li>C#</li></ul>
         <div class="plinks">
@@ -780,12 +772,10 @@
         </p>
         <p class="desc">
           Ridge reached a mean R squared of 0.29 against 0.21 for the CNN, and
-          Ridge recovered exact target genes at higher rates than CNN SHAP values
-          and direct measurement. Direct measurement led on related gene recovery,
-          the model rankings were mostly dissimilar, and the metrics were not
-          saturated by direct measurement. My contributions
-          were results generation, results analysis, preliminary report writing,
-          and the 1D CNN.
+          recovered exact target genes at higher rates than CNN SHAP values and
+          direct measurement. Direct measurement led on related gene recovery.
+          My contributions were results generation and analysis, preliminary
+          report writing, and the 1D CNN.
         </p>
         <div class="plinks">
           <a href="https://github.com/Pokanoise/Drug-Response-Prediction">Repository</a>
@@ -807,12 +797,12 @@
         <p class="lane">Data and AI</p>
         <h3>Cropland Analysis</h3>
         <p class="desc">
-          A natural-language agent for asking questions about cropland data. It reads
-          the database schema, resolves country names, searches a dataset catalog, and
-          writes a single SQL query, spatial when the question calls for it. The
-          query runs through a read-only sandbox, the agent verifies the result, and
-          then it explains the answer. The database computes the numbers. The language
-          model plans and calls tools.
+          A natural-language agent for cropland data. It reads the database schema,
+          resolves country names, searches a dataset catalog, and writes a single
+          SQL query, spatial when the question calls for it. The query runs through
+          a read-only sandbox, the agent verifies the result, and then it explains
+          the answer. The database computes the numbers. The language model plans
+          and calls tools.
         </p>
         <p class="desc">
           One example question asks where the field map most disagrees with FAOSTAT
@@ -842,14 +832,12 @@
         <p class="desc">
           <strong>Pastel is the part I was most excited to build.</strong>
           Halgoh is a chatbot with its own visual image editing suite. You upload
-          images into a gallery and image manager, then open Pastel to edit them
-          with grayscale, edge detection, blur, posterize, and invert. Every edit
-          saves as a new file, so the original stays untouched.
+          images into a gallery and image manager, then open Pastel to edit them.
+          Every edit saves as a new file, so the original stays untouched.
         </p>
         <p class="desc">
-          Around Pastel, I built the rest of Halgoh's visual and language tools.
-          Ask what something looks like and it pulls a matching image from
-          CIFAR-10 by keyword. It also generates Perlin noise abstract art, reads
+          Around Pastel, ask what something looks like and Halgoh pulls a matching
+          image from CIFAR-10 by keyword. It generates Perlin noise abstract art, reads
           sentiment with a Naive Bayes classifier, looks up WordNet definitions
           and synonyms and Wikipedia year events, and shares poems and jokes or
           plays games like Mad Libs and rock paper scissors.
@@ -908,7 +896,7 @@
         <h3>Online Marketplace</h3>
         <p class="desc">
           An electronics storefront built with Adrian Hernandez and Mark
-          Loffman. It has product browsing, a cart, inventory and stock handling,
+          Loffman. It has product browsing, a cart, inventory handling,
           member accounts, an image captcha, and a staff page.
         </p>
         <ul class="tech"><li>ASP.NET</li><li>C#</li><li>WCF services</li></ul>
@@ -956,8 +944,7 @@
         <p class="lane">Graphics and Gaming · Systems and Tools</p>
         <h3>Teaching and UGTA Contributions</h3>
         <p class="desc">
-          Workshops I designed and ran for game development students, with
-          slides and demos students could build along with. Basic Optimization
+          Workshops I designed and ran for game development students. Basic Optimization
           in Games is still in progress and being expanded. Guest speakers
           included Tim McMillen, Evan Koutsogiannis, and Brett from GLB Games.
           With thanks to Justin Selgrad, the instructor I TA'd for and a mentor,
@@ -1010,36 +997,30 @@
       </figure>
       <div class="game-body" id="silva-body">
         <p class="desc">
-          <strong>Pre-match AI stat setting.</strong> The capstone required AI inside
-          the gameplay, so before a match an AI agent sets the enemy and tower
-          stats for that match. The game sends a structured JSON schema
-          describing the Nexus, Nexus tower, towers, and minions through Roblox
-          HttpService to a Node.js backend. The backend validates the schema,
-          formats a prompt for GPT 5.1, then validates the reply and clamps
-          every value to designer set minimum and maximum bounds before
-          returning structured JSON. Back in Roblox, the response becomes Lua
-          tables and the updated stats apply to minions, towers, and the Nexus
-          before play begins, changing how enemy agents behave. AI also handles
-          minion pathfinding. At the end of a match, the game generates JSON
-          files of match data for AI analysis, and that analysis feeds the
-          stats set for the next match as matches loop automatically. Konark
-          Navare built and integrated the AI backend endpoint and hosting
-          service.
+          <strong>Pre-match AI stat setting.</strong> Before a match, an AI agent sets
+          the enemy and tower stats for that match. The game sends a JSON schema
+          for the Nexus, Nexus tower, towers, and minions through Roblox
+          HttpService to a Node.js backend, which validates it, prompts GPT 5.1,
+          and clamps every returned value to designer set bounds. The updated
+          stats apply before play begins, and AI also handles minion pathfinding.
+          Match data is analyzed after each match and feeds the next match's
+          stats as matches loop automatically. Konark Navare built and integrated
+          the AI backend endpoint and hosting service.
         </p>
         <div class="contrib" id="silva-my-work">
           <h4>My work</h4>
           <ul>
             <li>Character design and mechanics.</li>
             <li>Party and queue matchmaking</li>
-            <li>GUI interface and HUD user experience, including hero HUD, ability and ultimate interface, status icons, and keybind customization</li>
+            <li>GUI and HUD, including hero HUD, ability and ultimate interface, status icons, and keybind customization</li>
             <li>Projectile arc visualizer and improved camera facing</li>
             <li>Procedural VFX for the heroes, including Alchemist and Werewolf abilities, animations, and passive effects</li>
-            <li>Tower and Nexus tower systems, with VFX and sound support</li>
-            <li>Character and environment sound effects</li>
+            <li>Tower and Nexus tower systems</li>
+            <li>Character, environment, tower, and Nexus sound effects</li>
             <li>Code structure organization</li>
           </ul>
         </div>
-        <ul class="tech" id="silva-tech"><li>Roblox Studio</li><li>Luau</li><li>Node.js backend</li></ul>
+        <ul class="tech" id="silva-tech"><li>Luau</li><li>Node.js backend</li></ul>
       </div>
       <div class="game-arch-section" id="silva-arch">
         <h4>Pre-match AI architecture</h4>
@@ -1160,14 +1141,13 @@
         <div class="contrib" id="fernwall-my-work">
           <h4>My work</h4>
           <ul>
-            <li>Character design and game design</li>
+            <li>Character design</li>
             <li>Currency system, purchasing and gaining currency</li>
             <li>In-game shop, the interface and the code behind it</li>
             <li>Item design, mechanics, and code for weapons and armor</li>
             <li>Inventory management scripting</li>
             <li>NPC design and interactions, with speech bubbles and dialogue appearing when the player comes within a certain radius</li>
             <li>Pet companion system for stat boosts, built during development and cut before the demo</li>
-            <li>User experience</li>
           </ul>
         </div>
         <figure class="game-quote" id="fernwall-quote">
@@ -1203,8 +1183,7 @@
         </div>
         <p class="desc">
           A horror game we built in about a week. It opens with a cutscene I
-          suggested and built, and people ended up loving how cinematic it
-          felt: driving through the forest at night, on a call
+          suggested and built: driving through the forest at night, on a call
           with a friend who invited me camping. One wrong turn later, you end
           up in a lumberyard with a killer lumberjack.
         </p>
@@ -1242,8 +1221,8 @@
         </p>
         <p class="desc">
           WASD moves, Shift runs, Control crouches, Space jumps, and the
-          middle mouse button zooms. We built it in Unity, with terrain and
-          nav agents driving how the lumberjack moves through the yard.
+          middle mouse button zooms. Terrain and nav agents drive how the
+          lumberjack moves through the yard.
         </p>
         <p class="desc">
           This was a really fun jam, and it is one of the group jams I am
@@ -1254,8 +1233,6 @@
         <div class="contrib" id="lumberjack-my-work">
           <h4>My work</h4>
           <ul>
-            <li>Lead production</li>
-            <li>Game design</li>
             <li>Programming the lumberjack AI</li>
             <li>Level design and programming for the introductory cutscene, driving through the forest at night</li>
             <li>Voice acting for the phone call in the cutscene, with Ini as the other voice on the call</li>
@@ -1320,7 +1297,7 @@
           <h3>Capstone Software Engineer, ReportAssist</h3>
           <p class="where">General Dynamics Mission Systems, sponsor Tim Das</p>
         </div>
-        <p class="what">Delivered auditable output across five document types for engineers and technical writers.</p>
+        <p class="what">Delivered the team capstone workflow for GDMS engineering documentation.</p>
       </div>
       <div class="exp-row">
         <div class="when">May 2025 – Aug 2025</div>
@@ -1336,7 +1313,7 @@
           <h3>Undergraduate Teaching Assistant</h3>
           <p class="where">Arizona State University · 3 semesters</p>
         </div>
-        <p class="what">I supported the professor and helped game development students build mechanics and systems for their games and final projects. I created and taught my own workshops, coordinated guest speakers, and held office hours.</p>
+        <p class="what">I supported the professor, helped game development students build mechanics and systems for their games and final projects, and held office hours.</p>
       </div>
     </div>
   </section>
@@ -1350,11 +1327,8 @@
       <div>
         <p class="lede">I am an American Indian student. I was recognized through American Indian Student Support Services and attended its commencement celebration.</p>
         <p>
-          I spent three semesters as an undergraduate teaching assistant for
-          game development courses, helping students build mechanics and
-          systems for their games and final projects. Teaching shaped how I
-          think about tools and interfaces. I highly value design that
-          anyone can use.
+          Teaching shaped how I think about tools and interfaces. I highly
+          value design that anyone can use.
         </p>
         <p>I want to make life easier for those around me.</p>
       </div>
@@ -1385,7 +1359,7 @@
   <section id="favorite-literature" aria-labelledby="favorite-literature-h">
     <div class="sec-head">
       <h2 id="favorite-literature-h">Favorite <em>literature</em></h2>
-      <p>Books that keep me curious and send me exploring further.</p>
+      <p>Books that keep me curious.</p>
     </div>
     <div class="refs">
       <article class="ref" style="--accent:var(--coral)">
@@ -1400,7 +1374,7 @@
           <h3><a href="https://thebookofshaders.com/12/">The Book of Shaders</a></h3>
           <p class="author">Patricio Gonzalez Vivo and Jen Lowe</p>
         </div>
-        <p class="note">Chapter 12, Cellular Noise, inspired Cellular Shading for Organic Topology. It is also a good read on how simple distance rules grow into organic patterns.</p>
+        <p class="note">Chapter 12, Cellular Noise, on how simple distance rules grow into organic patterns.</p>
       </article>
       <article class="ref" style="--accent:var(--engine)">
         <p class="rno">No. 02</p>
@@ -1427,7 +1401,7 @@
             <li><em>GPU Gems 3</em>, edited by Hubert Nguyen</li>
           </ul>
         </div>
-        <p class="note">A deep well of rendering techniques to read through and try out, one idea at a time.</p>
+        <p class="note">Rendering techniques to read through and try out, one idea at a time.</p>
       </article>
       <article class="ref" style="--accent:var(--field)">
         <p class="rno">No. 03</p>
@@ -1441,7 +1415,7 @@
           <h3><a href="https://natureofcode.com">The Nature of Code</a></h3>
           <p class="author">Daniel Shiffman</p>
         </div>
-        <p class="note">Simulating natural systems with code. Forces, flocking, and growth rules that turn simple math into lifelike motion.</p>
+        <p class="note">Forces, flocking, and growth rules that turn simple math into lifelike motion.</p>
       </article>
       <article class="ref" style="--accent:var(--drug)">
         <p class="rno">No. 04</p>
