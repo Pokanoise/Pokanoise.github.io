@@ -398,6 +398,9 @@
   .top-interests h2{font-family:"Archivo",system-ui,sans-serif;font-size:.68rem;font-weight:600;text-transform:uppercase;letter-spacing:.16em;color:var(--ink-soft);margin:0 0 12px}
   /* extra breathing room between the Tools and frameworks row and the lists */
   .top-lists{margin-top:18px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:clamp(36px,6vw,88px);align-items:start}
+  /* no grey rule above What I am into or What I am working toward */
+  .top-lists > .about-block,
+  .top-lists > div > .about-block:first-child{border-top:none}
   #work{padding-top:clamp(48px,5vw,72px)}
   @media (max-width:700px){
     .top-lists{grid-template-columns:minmax(0,1fr)}
